@@ -15,3 +15,8 @@ Amazon Cognito is compliant with SOC 1-3, PCI DSS, ISO 27001, and is HIPAA-BAA e
 2. User-pool signup policy allows to make user from signup themselves or create user from administrator.
 3. Steps of user-pool creation are as follows([steps](https://docs.aws.amazon.com/cognito/latest/developerguide/getting-started-with-cognito-user-pools.html))
 > 
+
+
+
+### AWS Amplify - Authorization/Authentication 
+Using AWS Amplify CLI to setup Cognito on web, mobile applications and use AWS Amplify framework to build client side to authenticate and authorize using Cognito user-pool and identity-pool  
