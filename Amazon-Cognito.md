@@ -19,4 +19,8 @@ Amazon Cognito is compliant with SOC 1-3, PCI DSS, ISO 27001, and is HIPAA-BAA e
 
 
 ### AWS Amplify - Authorization/Authentication 
+Source  
+- [Docs](https://docs.amplify.aws/)
+- [Amplify - Authentication](https://docs.amplify.aws/lib/auth/getting-started/q/platform/js)  
+
 Using AWS Amplify CLI to setup Cognito on web, mobile applications and use AWS Amplify framework to build client side to authenticate and authorize using Cognito user-pool and identity-pool  
