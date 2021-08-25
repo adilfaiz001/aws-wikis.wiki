@@ -13,6 +13,12 @@ Serverless Application Model
 
 **Resource Type**
 
+**Parameters**
+
+**Pseudo**
+
+**Intrinsic Functions**
+
 
 ### Multi-Environment and Staging 
 Sources
