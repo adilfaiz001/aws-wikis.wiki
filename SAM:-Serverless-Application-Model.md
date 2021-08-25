@@ -9,7 +9,9 @@ Serverless Application Model
 [What is SAM ?](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html)
 
 ### SAM Specification
+**Template Anatomy**
 
+**Resource Type**
 
 
 ### Multi-Environment and Staging 
