@@ -13,6 +13,26 @@ Serverless Application Model
 
 **Resource Type**
 
+### SAM Template 
+Source - [Deep Dive into AWS SAM](https://www.youtube.com/watch?v=CIdUU6rNdk4)
+
+- Templates Structure
+![image](https://user-images.githubusercontent.com/13364400/130853348-4362377e-5517-4193-877a-1ec55866536a.png)
+
+- AWS SAM Capabilities
+![image](https://user-images.githubusercontent.com/13364400/130853967-f69a8957-cb65-4078-92a8-bd0989c51bd1.png)
+
+- AWS Lambda 
+![image](https://user-images.githubusercontent.com/13364400/130854059-10665ed0-4f34-454d-aad3-25b911ec44f8.png)
+
+- AWS API Gateway
+![image](https://user-images.githubusercontent.com/13364400/130854141-2645ae94-1e71-46ee-82fa-da40c2c8c75d.png)
+
+- Sample Workflow - Parameters, Mappings, Lambda, Api Gateway
+![image](https://user-images.githubusercontent.com/13364400/130854337-82203308-920b-4279-abd9-2a4f0298c449.png)
+![image](https://user-images.githubusercontent.com/13364400/130854518-a224d616-7a4f-4021-9a69-87e2860f1a61.png)
+
+
 ### Building Reusable Templates
 Source - [Mastering the AWS Serverless Application Model ](https://www.youtube.com/watch?v=QBBewrKR1qg&list=WL&index=5&t=591s)
 ![image](https://user-images.githubusercontent.com/13364400/130847559-071f461a-1bea-4682-8429-4033c2a34b67.png)
