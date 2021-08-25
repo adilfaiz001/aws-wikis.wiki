@@ -13,12 +13,21 @@ Serverless Application Model
 
 **Resource Type**
 
-**Parameters**
+### Building Reusable Templates
+Source - [Mastering the AWS Serverless Application Model ](https://www.youtube.com/watch?v=QBBewrKR1qg&list=WL&index=5&t=591s)
+![image](https://user-images.githubusercontent.com/13364400/130847559-071f461a-1bea-4682-8429-4033c2a34b67.png)
 
-**Pseudo**
+- Using Parameters, we can define variables to pass on the building state of the template to pass on specific or default value at run time 
+![image](https://user-images.githubusercontent.com/13364400/130847981-6da73646-c2f2-4da7-b270-53b76ab7ce9e.png)
 
-**Intrinsic Functions**
+- Using Pseudo Parameters
+![image](https://user-images.githubusercontent.com/13364400/130848820-58a70d0d-65ee-4d65-b960-7aa8f2278de2.png)
 
+- Intrinsic Functions 
+![image](https://user-images.githubusercontent.com/13364400/130848951-c9a36d8d-b1e2-42fc-9c3c-86be6cc9de0c.png)
+
+- Example 
+![image](https://user-images.githubusercontent.com/13364400/130849040-9b81aed3-6b7a-4ee4-924a-3f9c6286f9c2.png)
 
 ### Multi-Environment and Staging 
 Sources
