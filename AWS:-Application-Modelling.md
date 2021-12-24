@@ -1,0 +1,3 @@
+Application Model
+-
+Whenever starting a project or application, we start with imagining, its structure, scale, future perspective, space for growing its spectrum and many more. Here we will study and write down each and every aspect of decision making steps like building a small scale application to large scale application with choosing different type of design patterns like monolithic, microservices, functional or class based or anything which can make magic happen.
